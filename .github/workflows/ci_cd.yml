@@ -37,6 +37,7 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           vale-version: "3.3.0"
+          use-python-cache: false
 
   create-archives:
     name: "Create archives and build documentation"
